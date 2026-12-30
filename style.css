@@ -1,0 +1,53 @@
+/* ---------- Page ---------- */
+body {
+  margin: 0;
+  padding: 64px clamp(24px, 6%, 80px);
+  background: #fff;
+  color: #1d1f1a;
+  font: 18px/1.6 "Hanken Grotesk", sans-serif;
+}
+
+a { color: inherit; text-underline-offset: 3px; }
+a:hover { color: #55584e; }
+
+/* ---------- Title and picture ---------- */
+h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 6px 0 0;
+  font-size: 26px;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.slug { width: 300px; max-width: 100%; margin: 32px 0 48px; }
+.slug img { display: block; width: 100%; height: auto; }
+.slug figcaption { margin-top: 8px; font-size: 13px; line-height: 1.5; white-space: nowrap; }
+
+/* ---------- Sections that open and close ---------- */
+summary { list-style: none; cursor: pointer; font-weight: 700; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+summary:focus-visible { outline: 3px solid #1d1f1a; outline-offset: 2px; }
+
+.section > summary { padding: 14px 0; font-size: 26px; line-height: 1.25; letter-spacing: -0.01em; }
+.sub > summary { padding: 12px 0; font-size: 19px; line-height: 1.4; }
+.step > summary { padding: 10px 0; line-height: 1.4; }
+
+.section-text { padding: 4px 0 12px; }
+.sub-text { padding: 4px 0 12px; }
+.step-text { padding: 6px 0 28px 22px; }
+
+details p { margin: 0 0 20px; }
+details ul { margin: 0; padding-left: 22px; }
+details li { margin-bottom: 12px; }
+details li ul { margin: 12px 0 24px; }
+
+/* ---------- Footer ---------- */
+footer { margin-top: 96px; font-size: 15px; }
+footer a { white-space: nowrap; }
